@@ -1,24 +1,17 @@
 {
-  "generatedAt": "2026-12-21T19:28:10.109848+00:00",
+  "generatedAt": "2026-12-22T17:02:24.342904+00:00",
   "movies": {
     "a magia começa na rocha encantada|": [
       "apple"
     ],
+    "amor|": [
+      "prime"
+    ],
     "drácula - uma história de amor eterno|": [
       "globoplay"
     ],
-    "eternidade|": [
-      "apple"
-    ],
     "medo|": [
       "netflix"
-    ],
-    "miraculous world tóquio – força estelar|": [
-      "globoplay"
-    ],
-    "não!|": [
-      "netflix",
-      "prime"
     ],
     "plano em família 2|": [
       "apple"
@@ -38,11 +31,11 @@
     "007 cassino royale|": [
       "prime"
     ],
-    "007 sem tempo para morrer|": [
+    "007 operação skyfall|": [
       "prime"
     ],
-    "13 horas os soldados secretos de benghazi|": [
-      "paramount"
+    "007 sem tempo para morrer|": [
+      "prime"
     ],
     "1917|": [
       "prime",
@@ -73,10 +66,6 @@
     ],
     "anjos da lei|": [
       "paramount"
-    ],
-    "anônimo|": [
-      "netflix",
-      "prime"
     ],
     "argylle o superespião|": [
       "apple"
@@ -157,6 +146,7 @@
     ],
     "cidade de deus|": [
       "netflix",
+      "max",
       "globoplay"
     ],
     "cidade perdida|": [
@@ -164,9 +154,6 @@
     ],
     "como treinar o seu dragão|": [
       "netflix",
-      "prime"
-    ],
-    "contra o tempo|": [
       "prime"
     ],
     "corações de ferro|": [
@@ -199,9 +186,6 @@
     ],
     "encontro explosivo|": [
       "globoplay"
-    ],
-    "esquadrao suicida|": [
-      "max"
     ],
     "eternos|": [
       "disney"
@@ -239,9 +223,6 @@
     "godzilla|": [
       "max"
     ],
-    "godzilla ii rei dos monstros|": [
-      "max"
-    ],
     "greyhound - na mira do inimigo|": [
       "apple"
     ],
@@ -269,14 +250,10 @@
     "homem-aranha 3|": [
       "max"
     ],
-    "homem-aranha de volta ao lar|": [
-      "max"
-    ],
     "homem-formiga e a vespa|": [
       "disney"
     ],
     "homem-aranha longe de casa|": [
-      "netflix",
       "disney",
       "apple"
     ],
@@ -329,7 +306,8 @@
       "prime"
     ],
     "john wick 3|": [
-      "netflix"
+      "netflix",
+      "prime"
     ],
     "jumanji próxima fase|": [
       "netflix"
@@ -373,9 +351,6 @@
       "netflix"
     ],
     "missão impossível|": [
-      "paramount"
-    ],
-    "missão impossível - acerto de contas parte 1|": [
       "paramount"
     ],
     "missão impossível - nação secreta|": [
@@ -425,9 +400,6 @@
       "max",
       "disney"
     ],
-    "o esquadrão suicida|": [
-      "max"
-    ],
     "o espetacular homem-aranha 2 a ameaça de electro|": [
       "max",
       "disney"
@@ -461,6 +433,9 @@
     "os provocadores|": [
       "apple"
     ],
+    "os três mosqueteiros milady|": [
+      "globoplay"
+    ],
     "os vingadores the avengers|": [
       "disney"
     ],
@@ -482,7 +457,6 @@
     ],
     "polar|": [
       "netflix",
-      "prime",
       "disney"
     ],
     "projeto gemini|": [
@@ -619,9 +593,6 @@
     "a era do gelo 3|": [
       "netflix"
     ],
-    "a família addams|": [
-      "paramount"
-    ],
     "a lua|": [
       "globoplay"
     ],
@@ -698,7 +669,6 @@
     ],
     "o expresso polar|": [
       "netflix",
-      "prime",
       "disney"
     ],
     "o estranho mundo de jack|": [
@@ -731,6 +701,9 @@
       "globoplay"
     ],
     "pokémon o filme|": [
+      "globoplay"
+    ],
+    "pokémon arceus e a jóia da vida|": [
       "globoplay"
     ],
     "pokémon lucario e o mistério de mew|": [
@@ -809,9 +782,6 @@
     "o mágico de oz|": [
       "max"
     ],
-    "a filha do presidente|": [
-      "globoplay"
-    ],
     "a grande aposta|": [
       "paramount"
     ],
@@ -823,6 +793,9 @@
     ],
     "alvin e os esquilos 3|": [
       "globoplay"
+    ],
+    "amor²|": [
+      "prime"
     ],
     "as branquelas|": [
       "max"
@@ -868,6 +841,9 @@
     ],
     "esqueceram de mim 2 perdido em nova york|": [
       "disney"
+    ],
+    "ferias frustradas|": [
+      "prime"
     ],
     "flora e filho música em família|": [
       "apple"
@@ -940,6 +916,9 @@
     "querido papai noel|": [
       "paramount"
     ],
+    "simplesmente amor|": [
+      "prime"
+    ],
     "sr. & sra. smith|": [
       "netflix",
       "paramount"
@@ -952,9 +931,6 @@
     ],
     "todo mundo em panico 3|": [
       "paramount"
-    ],
-    "todos menos você|": [
-      "netflix"
     ],
     "um filme minecraft|": [
       "netflix",
@@ -978,8 +954,9 @@
       "prime",
       "max"
     ],
-    "a teia|": [
-      "globoplay"
+    "assassino por acaso|": [
+      "prime",
+      "max"
     ],
     "los angeles cidade proibida|": [
       "paramount"
@@ -1028,9 +1005,6 @@
     ],
     "a última chance|": [
       "apple"
-    ],
-    "acerto de contas|": [
-      "paramount"
     ],
     "adoráveis mulheres|": [
       "netflix"
@@ -1109,9 +1083,6 @@
       "netflix",
       "max"
     ],
-    "milagre na cela 7|": [
-      "globoplay"
-    ],
     "minha culpa|": [
       "prime"
     ],
@@ -1120,9 +1091,6 @@
     ],
     "novo mundo|": [
       "prime"
-    ],
-    "o canto do cisne|": [
-      "apple"
     ],
     "o impossivel|": [
       "netflix"
@@ -1163,9 +1131,6 @@
     ],
     "ray|": [
       "netflix"
-    ],
-    "raymond & ray|": [
-      "apple"
     ],
     "resgate|": [
       "prime"
@@ -1399,6 +1364,9 @@
       "prime",
       "max"
     ],
+    "blush|": [
+      "apple"
+    ],
     "capitão américa|": [
       "disney"
     ],
@@ -1445,6 +1413,9 @@
     "jurassic world recomeço|": [
       "prime"
     ],
+    "laranja mecânica|": [
+      "max"
+    ],
     "mickey 17|": [
       "netflix",
       "max"
@@ -1482,7 +1453,11 @@
       "disney"
     ],
     "meu malvado favorito 2|": [
+      "prime",
       "max"
+    ],
+    "central do brasil|": [
+      "globoplay"
     ],
     "viva a vida|": [
       "disney"
@@ -1563,7 +1538,6 @@
       "disney"
     ],
     "as viuvas|": [
-      "paramount",
       "globoplay"
     ],
     "caçadores|": [
@@ -1618,7 +1592,6 @@
       "max"
     ],
     "chamas da vingança|": [
-      "paramount",
       "globoplay"
     ],
     "demônio|": [
@@ -1629,9 +1602,6 @@
     ],
     "entre montanhas|": [
       "apple"
-    ],
-    "frankenstein entre anjos e demônios|": [
-      "globoplay"
     ],
     "frankenstein|": [
       "netflix"
@@ -1696,12 +1666,10 @@
       "paramount"
     ],
     "pânico|": [
-      "netflix"
-    ],
-    "pânico vi|": [
+      "netflix",
       "paramount"
     ],
-    "sorria 2|": [
+    "pânico vi|": [
       "paramount"
     ],
     "venom|": [
@@ -1717,9 +1685,6 @@
     "parte 1|": [
       "prime"
     ],
-    "como agarrar meu ex-namorado|": [
-      "globoplay"
-    ],
     "indomáveis|": [
       "paramount"
     ],
@@ -1728,6 +1693,9 @@
     ],
     "meu amigo|": [
       "netflix"
+    ],
+    "nossa vizinhança|": [
+      "globoplay"
     ],
     "3 - harry potter e o prisioneiro de azkaban 4k|": [
       "prime",
@@ -1751,12 +1719,6 @@
     "dungeons & dragons honra entre rebeldes 4k [hybrid]|": [
       "paramount"
     ],
-    "missão impossível - acerto de contas parte 1 4k [hybrid]|": [
-      "paramount"
-    ],
-    "missão impossível - acerto de contas parte 1 4k|": [
-      "paramount"
-    ],
     "#natal [l]|": [
       "prime"
     ],
@@ -1768,7 +1730,6 @@
       "max"
     ],
     "a fúria [l]|": [
-      "paramount",
       "globoplay"
     ],
     "a invasão [l]|": [
@@ -1818,11 +1779,9 @@
       "paramount"
     ],
     "chamas da fúria [l]|": [
-      "paramount",
       "globoplay"
     ],
     "chamas da vingança [l]|": [
-      "paramount",
       "globoplay"
     ],
     "charlie brown [l]|": [
@@ -1861,14 +1820,14 @@
     "entre montanhas [l]|": [
       "apple"
     ],
-    "eternidade [l]|": [
-      "apple"
-    ],
     "extinção [l]|": [
       "netflix",
       "paramount"
     ],
     "f1 - o filme [l]|": [
+      "apple"
+    ],
+    "fathom [l]|": [
       "apple"
     ],
     "free guy assumindo o controle [l]|": [
@@ -1932,9 +1891,6 @@
       "prime",
       "max"
     ],
-    "missão impossível - acerto de contas parte 1 [l]|": [
-      "paramount"
-    ],
     "missão resgate [l]|": [
       "prime"
     ],
@@ -1960,10 +1916,6 @@
       "prime",
       "max"
     ],
-    "nobody|": [
-      "netflix",
-      "prime"
-    ],
     "não vá [l]|": [
       "netflix",
       "prime"
@@ -1986,9 +1938,6 @@
       "globoplay"
     ],
     "o demônio entre nós [l]|": [
-      "max"
-    ],
-    "o esquadrão suicida [l]|": [
       "max"
     ],
     "o estranho [l]|": [
@@ -2054,12 +2003,6 @@
     "the killer [l]|": [
       "globoplay"
     ],
-    "the legion [l]|": [
-      "max"
-    ],
-    "the mission [l]|": [
-      "max"
-    ],
     "the order [l]|": [
       "prime",
       "max"
@@ -2071,7 +2014,6 @@
       "max"
     ],
     "v de vingança [l]|": [
-      "paramount",
       "globoplay"
     ],
     "vingadores era de ultron [l]|": [
@@ -2112,9 +2054,6 @@
     "o encontro [l]|": [
       "max"
     ],
-    "marty supreme|": [
-      "prime"
-    ],
     "zootopia 2|": [
       "disney"
     ],
@@ -2139,12 +2078,6 @@
     "um lugar silencioso|": [
       "netflix",
       "paramount"
-    ],
-    "é natal de novo|": [
-      "apple"
-    ],
-    "marty|": [
-      "prime"
     ],
     "a.i. inteligência artificial|": [
       "netflix"
@@ -2193,9 +2126,6 @@
     "super mario galaxy o filme|": [
       "prime"
     ],
-    "13º distrito|": [
-      "globoplay"
-    ],
     "i.s.s [l]|": [
       "disney"
     ],
@@ -2207,12 +2137,6 @@
     ],
     "o drama|": [
       "prime"
-    ],
-    "13º distrito [l]|": [
-      "globoplay"
-    ],
-    "esquadrão suicida [l]|": [
-      "max"
     ],
     "bumblebee (2018)|": [
       "paramount"
@@ -2243,6 +2167,9 @@
       "netflix",
       "prime"
     ],
+    "deixa acontecer|": [
+      "globoplay"
+    ],
     "mundo novo|": [
       "prime"
     ],
@@ -2258,9 +2185,6 @@
     "jack reacher sem retorno|": [
       "paramount"
     ],
-    "projeto internato|": [
-      "paramount"
-    ],
     "tomb raider a origem|": [
       "paramount"
     ],
@@ -2272,9 +2196,6 @@
     ],
     "anjos da noite|": [
       "globoplay"
-    ],
-    "projeto internato [l]|": [
-      "paramount"
     ],
     "exit 8|": [
       "paramount"
@@ -2291,9 +2212,6 @@
     "o espetacular homem-aranha [l]|": [
       "max",
       "disney"
-    ],
-    "passageiro do mal|": [
-      "paramount"
     ],
     "não case!|": [
       "max"
@@ -2358,6 +2276,9 @@
     "capitão américa o soldado invernal|": [
       "disney"
     ],
+    "jackass o último é o melhor|": [
+      "paramount"
+    ],
     "a origem [l]|": [
       "max"
     ],
@@ -2377,7 +2298,8 @@
       "netflix"
     ],
     "john wick 3 parabellum|": [
-      "netflix"
+      "netflix",
+      "prime"
     ],
     "john wick um novo dia para matar|": [
       "netflix",
@@ -2461,6 +2383,9 @@
     "caras|": [
       "globoplay"
     ],
+    "chernobyl|": [
+      "max"
+    ],
     "community|": [
       "netflix"
     ],
@@ -2516,8 +2441,7 @@
       "paramount"
     ],
     "justificado|": [
-      "prime",
-      "disney"
+      "prime"
     ],
     "landman|": [
       "paramount"
@@ -2623,9 +2547,6 @@
     "a máquina do destino|": [
       "apple"
     ],
-    "a rocha encantada|": [
-      "apple"
-    ],
     "a ultima fronteira|": [
       "apple"
     ],
@@ -2636,9 +2557,6 @@
       "apple"
     ],
     "acima de qualquer suspeita|": [
-      "apple"
-    ],
-    "alvo primario|": [
       "apple"
     ],
     "amor platônico|": [
@@ -2715,15 +2633,15 @@
     "historico criminal|": [
       "apple"
     ],
-    "histórias maravilhosas|": [
-      "apple"
-    ],
     "home before dark|": [
       "apple"
     ],
     "homeland|": [
       "netflix",
       "disney"
+    ],
+    "ilha das formas|": [
+      "apple"
     ],
     "iluminadas|": [
       "apple"
@@ -2756,6 +2674,9 @@
     "mythic quest raven's banquet|": [
       "apple"
     ],
+    "noite na terra em cores|": [
+      "apple"
+    ],
     "o conto da aia|": [
       "netflix",
       "prime",
@@ -2764,12 +2685,6 @@
       "globoplay"
     ],
     "o estudio|": [
-      "apple"
-    ],
-    "o psiquiatra ao lado|": [
-      "apple"
-    ],
-    "onde esta a wanda|": [
       "apple"
     ],
     "os bandidos do tempo|": [
@@ -2799,9 +2714,6 @@
     "queens|": [
       "netflix",
       "paramount"
-    ],
-    "ra e sapo|": [
-      "apple"
     ],
     "revenge|": [
       "disney"
@@ -2971,9 +2883,6 @@
       "globoplay"
     ],
     "febre do ouro|": [
-      "max"
-    ],
-    "masterchef eua|": [
       "max"
     ],
     "9-1-1|": [
@@ -3175,12 +3084,10 @@
       "globoplay"
     ],
     "evil contatos sobrenaturais|": [
-      "paramount",
-      "globoplay"
+      "paramount"
     ],
     "evil_ contatos sobrenaturais|": [
-      "paramount",
-      "globoplay"
+      "paramount"
     ],
     "fbi|": [
       "paramount",
@@ -3272,9 +3179,6 @@
       "prime",
       "max"
     ],
-    "a idade dourada|": [
-      "max"
-    ],
     "a sete palmos|": [
       "max"
     ],
@@ -3288,6 +3192,9 @@
       "max"
     ],
     "as terríveis aventuras de billy e mandy|": [
+      "max"
+    ],
+    "banshee|": [
       "max"
     ],
     "batman a série animada|": [
@@ -3359,9 +3266,6 @@
     "hora de aventura|": [
       "max"
     ],
-    "hora de aventura com fionna e cake|": [
-      "max"
-    ],
     "jovem sheldon|": [
       "netflix",
       "max"
@@ -3405,6 +3309,7 @@
       "globoplay"
     ],
     "rick e morty|": [
+      "netflix",
       "max"
     ],
     "samurai jack|": [
@@ -3447,9 +3352,6 @@
       "max"
     ],
     "true detective|": [
-      "max"
-    ],
-    "ursos sem curso|": [
       "max"
     ],
     "veep|": [
@@ -3495,9 +3397,6 @@
     "billions|": [
       "paramount"
     ],
-    "black mirror|": [
-      "netflix"
-    ],
     "bojack horseman|": [
       "netflix"
     ],
@@ -3509,6 +3408,9 @@
     ],
     "cowboy bebop|": [
       "netflix"
+    ],
+    "dan da dan|": [
+      "max"
     ],
     "dicky e dawn|": [
       "paramount"
@@ -3569,9 +3471,6 @@
     "lucifer|": [
       "netflix"
     ],
-    "my name|": [
-      "disney"
-    ],
     "ninjago ascensao dos dragoes|": [
       "prime"
     ],
@@ -3605,9 +3504,6 @@
       "netflix",
       "paramount"
     ],
-    "pj masks herois de pijama|": [
-      "max"
-    ],
     "platonico|": [
       "apple"
     ],
@@ -3635,6 +3531,7 @@
       "netflix"
     ],
     "suits|": [
+      "netflix",
       "prime"
     ],
     "supergirl|": [
@@ -3666,6 +3563,9 @@
     "the walking dead|": [
       "netflix",
       "disney"
+    ],
+    "the witcher|": [
+      "netflix"
     ],
     "vai!|": [
       "globoplay"
@@ -3705,6 +3605,9 @@
     "barriga de aluguel|": [
       "globoplay"
     ],
+    "bebê a bordo|": [
+      "globoplay"
+    ],
     "belíssima|": [
       "globoplay"
     ],
@@ -3729,6 +3632,9 @@
     "dona de mim|": [
       "globoplay"
     ],
+    "duas caras|": [
+      "globoplay"
+    ],
     "elas por elas|": [
       "globoplay"
     ],
@@ -3748,6 +3654,9 @@
       "globoplay"
     ],
     "império|": [
+      "globoplay"
+    ],
+    "kubanacan|": [
       "globoplay"
     ],
     "laços de família|": [
@@ -3838,9 +3747,6 @@
     "viver a vida|": [
       "globoplay"
     ],
-    "volta por cima|": [
-      "globoplay"
-    ],
     "a casa do mickey mouse|": [
       "disney"
     ],
@@ -3867,6 +3773,8 @@
       "globoplay"
     ],
     "chapolin colorado|": [
+      "prime",
+      "max",
       "globoplay"
     ],
     "chaves|": [
@@ -3901,8 +3809,7 @@
       "paramount"
     ],
     "justified|": [
-      "prime",
-      "disney"
+      "prime"
     ],
     "love - a história de lisey|": [
       "apple"
@@ -3913,17 +3820,14 @@
     "mad men inventando verdades|": [
       "disney"
     ],
-    "masterchef+|": [
-      "max"
-    ],
     "medium|": [
       "paramount"
     ],
     "mestres do ar|": [
       "apple"
     ],
-    "meu nome é|": [
-      "disney"
+    "mr. corman|": [
+      "apple"
     ],
     "my little pony a amizade é mágica|": [
       "netflix"
@@ -3948,9 +3852,6 @@
     ],
     "os|": [
       "globoplay"
-    ],
-    "peaky blinders|": [
-      "netflix"
     ],
     "pessoa de interesse|": [
       "netflix"
@@ -4121,7 +4022,6 @@
       "paramount"
     ],
     "seal team|": [
-      "netflix",
       "paramount"
     ],
     "south park|": [
@@ -4236,6 +4136,12 @@
     "barrados no baile|": [
       "netflix"
     ],
+    "off campus amores improvaveis|": [
+      "prime"
+    ],
+    "rancho dutton|": [
+      "paramount"
+    ],
     "prazer maximo garantido|": [
       "apple"
     ],
@@ -4254,9 +4160,6 @@
       "globoplay"
     ],
     "cabo do medo|": [
-      "apple"
-    ],
-    "lucky|": [
       "apple"
     ],
     "papel e tesoura|": [
